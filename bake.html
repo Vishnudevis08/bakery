@@ -1,0 +1,2676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff8f3">
+
+<title>VSB Bake Bliss | Elegance in Every Slice</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ==============================
+   GLOBAL SETTINGS/home/user/Documents/First website/bake.html
+================================ */
+
+:root {
+    --cream: #edf2da;
+    --pink: #dfa2c9;
+    --rose: #c77b83;
+    --dark-rose: #8b5680;
+    --brown: #c5a49a;
+    --text: #7f746f;
+    --white: #a18c8c;
+    --gold: #ae9a81;
+    --shadow: 0 12px 35px rgba(81, 78, 69, 0.757);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-square;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--brown);
+    overflow-x: hidden;
+}
+
+h1,h2,h3,h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-heading span {
+    color: var(--rose);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--text);
+    max-width: 580px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 27px;
+    border: none;
+    border-radius: 50px;
+    background: var(--rose);
+    color: white;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--dark-rose);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(199,123,131,.3);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--rose);
+    color: var(--dark-rose);
+}
+
+.btn-outline:hover {
+    background: var(--rose);
+    color: white;
+}
+
+/* ==============================
+   NAVIGATION
+================================ */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,248,242,.94);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 3px 15px rgba(0,0,0,.04);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: var(--dark-rose);
+}
+
+.logo small {
+    display: block;
+    font-family: 'DM Sans',sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-align: center;
+    color: var(--brown);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 29px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--rose);
+}
+
+.nav-order {
+    padding: 11px 22px;
+    background: var(--rose);
+    color: white !important;
+    border-radius: 30px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 27px;
+    color: var(--brown);
+}
+
+/* ==============================
+   HERO
+================================ */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, rgba(255,248,242,.97) 5%, rgba(255,248,242,.85) 45%, rgba(209, 203, 198, 0.05) 100%),
+    url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1800') center/cover;
+}
+
+.hero-content {
+    max-width: 620px;
+    padding: 100px 0;
+}
+
+.hero-tag {
+    color: var(--dark-rose);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 78px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--rose);
+    font-style: italic;
+}
+
+.hero p {
+    color: var(--text);
+    line-height: 1.9;
+    max-width: 490px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.hero-quote {
+    margin-top: 35px;
+    font-family: 'Playfair Display',serif;
+    font-style: italic;
+    color: var(--dark-rose);
+}
+
+/* ==============================
+   FEATURES
+================================ */
+
+.features {
+    background: white;
+    padding: 35px 0;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.feature-item {
+    padding: 12px;
+}
+
+.feature-item .icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.feature-item h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.feature-item p {
+    font-size: 12px;
+    color: var(--text);
+}
+
+/* ==============================
+   ABOUT
+================================ */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 180px 180px 20px 20px;
+    box-shadow: var(--shadow);
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 25px;
+    right: -20px;
+    background: white;
+    padding: 23px;
+    border-radius: 50%;
+    width: 115px;
+    height: 115px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: var(--dark-rose);
+    font-family: 'Playfair Display',serif;
+    box-shadow: var(--shadow);
+}
+
+.about-content h2 {
+    font-size: 43px;
+    margin: 15px 0 22px;
+}
+
+.about-content p {
+    color: var(--text);
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 25px 0;
+}
+
+.about-points div {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.about-points span {
+    color: var(--rose);
+    margin-right: 7px;
+}
+
+/* ==============================
+   CAKE COLLECTION
+================================ */
+
+.cakes-section {
+    background: #fff0ed;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 11px 22px;
+    border-radius: 30px;
+    border: 1px solid #e6c3c2;
+    background: white;
+    color: var(--brown);
+    font-weight: 600;
+    transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--rose);
+    color: white;
+    border-color: var(--rose);
+}
+
+.cake-grid {/home/user/Documents/First website/bake.html
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 27px;
+}
+
+.cake-card {
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: .35s;
+}
+
+.cake-card:hover {
+    transform: translateY(-9px);
+}
+
+.cake-card.hidden {
+    display: none;
+}
+
+.cake-image {
+    height: 245px;
+    overflow: hidden;
+    position: relative;
+}
+
+.cake-image img {
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.cake-card:hover .cake-image img {
+    transform: scale(1.09);
+}
+
+.cake-category {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    color: var(--dark-rose);
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.cake-info {
+    padding: 22px;
+}
+
+.cake-info h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.cake-info p {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.price-list {
+    display: flex;
+    justify-content: space-between;
+    margin: 18px 0;
+    padding: 13px 0;
+    border-top: 1px solid #f3e7e3;
+    border-bottom: 1px solid #f3e7e3;
+    font-size: 12px;
+}
+
+.price-list strong {
+    display: block;
+    color: var(--dark-rose);/home/user/Documents/First website/bake.html
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+.cake-order {
+    width: 100%;
+    border-radius: 9px;
+    padding: 13px;
+}
+
+/* ==============================
+   CUSTOM CAKES
+================================ */
+
+.custom-section {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.custom-section h2 {
+    font-size: clamp(35px,5vw,53px);
+    margin: 15px 0;
+}
+
+.custom-section p {
+    color: #e7d5cb;/home/user/Documents/First website/bake.html
+    line-height: 1.8;
+    max-width: 620px;
+    margin: 0 auto 28px;
+}
+
+.custom-types {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.custom-types span {
+    padding: 12px 20px;
+    background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 30px;/home/user/Documents/First website/bake.html
+}
+
+/* ==============================
+   WHY CHOOSE US
+================================ */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.why-card {/home/user/Documents/First website/bake.html
+    padding: 30px 23px;
+    background: white;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.why-card:hover {
+    transform: translateY(-7px);
+}
+
+.why-card .icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* ==============================
+   QUOTE SECTION
+================================ */
+
+.quote-section {
+    background: #f8e2df;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.quote-section .quote-icon {
+    font-size: 45px;
+    color: var(--rose);
+}
+
+.quote-section h2 {
+    max-width: 800px;
+    margin: 20px auto;
+    font-size: clamp(26px,4vw,40px);
+    font-style: italic;
+}
+
+.quote-author {
+    color: var(--dark-rose);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.quote-dots {
+    margin-top: 25px;
+}
+
+.quote-dot {
+    height: 9px;
+    width: 9px;
+    border: none;
+    border-radius: 50%;
+    margin: 5px;
+    background: #d5aaa8;
+}
+
+.quote-dot.active {
+    background: var(--dark-rose);
+}
+
+/* ==============================
+   GALLERY
+================================ */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+
+.gallery-item {
+    height: 260px;
+    overflow: hidden;
+    border-radius: 13px;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* ==============================
+   TESTIMONIALS
+================================ */
+
+.testimonial-section {
+    background: #fff0ed;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.testimonial {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.stars {
+    color: #d7a54c;
+    margin-bottom: 15px;
+}
+
+.testimonial p {
+    font-family: 'Playfair Display',serif;
+    font-style: italic;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.testimonial small {
+    color: var(--rose);
+    font-size: 11px;
+}
+
+/* ==============================
+   HOW TO ORDER
+================================ */
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--pink);
+    color: var(--dark-rose);
+    font-size: 24px;
+    font-family: 'Playfair Display',serif;
+    margin: 0 auto 20px;
+}
+
+.step h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.step p {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   CONTACT
+================================ */
+
+.contact-section {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 55px;
+}
+
+.contact-info h2 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.contact-info p {
+    color: var(--text);
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.contact-detail .icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: var(--pink);
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.contact-detail strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.contact-detail small {
+    color: var(--text);
+}
+
+.contact-form {
+    background: var(--cream);
+    padding: 35px;
+    border-radius: 18px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #eadbd5;
+    border-radius: 9px;
+    outline: none;
+    background: white;
+    font-family: inherit;
+    color: var(--brown);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--rose);
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+footer {
+    background: #392720;
+    color: white;
+    padding: 55px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display',serif;
+    font-size: 31px;
+    color: #f3c2c2;
+}
+
+footer p {
+    color: #d4c0b8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+footer h3 {
+    margin-bottom: 17px;
+    font-size: 20px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin: 12px 0;
+    color: #d4c0b8;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #f3c2c2;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.12);
+}
+
+/* ==============================
+   WHATSAPP FLOAT
+================================ */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 900;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #25D366;
+    color: white;
+    font-size: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* ==============================
+   MODALS
+================================ */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(30,20,20,.7);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: var(--cream);
+    width: min(550px,100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 35px;
+    border-radius: 18px;
+    position: relative;
+    animation: modalIn .3s ease;
+}
+
+@keyframes modalIn {
+    from {transform: translateY(25px);opacity: 0}
+    to {transform: translateY(0);opacity: 1}
+}
+
+.modal-close {
+    position: absolute;
+    right: 18px;
+    top: 15px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    color: var(--brown);
+}
+
+.modal-content h2 {
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.lightbox img {
+    max-height: 75vh;
+    width: auto;
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
+.lightbox {
+    background: rgba(0,0,0,.9);
+}
+
+.lightbox .modal-close {
+    color: white;
+    right: 25px;
+    top: 15px;
+}
+
+/* ==============================
+   SCROLL ANIMATION
+================================ */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .8s;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .cake-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .about-grid,
+    .contact-grid {
+        gap: 30px;
+    }
+}
+
+@media(max-width:700px) {
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        padding: 25px;
+        flex-direction: column;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        background:
+        linear-gradient(rgba(255,248,242,.88),rgba(255,248,242,.88)),
+        url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000') center/cover;
+        min-height: 590px;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 370px;
+    }
+
+    .about-badge {
+        right: 0;
+    }
+
+    .cake-grid,
+    .why-grid,
+    .gallery-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cake-image {
+        height: 260px;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-form {
+        padding: 23px;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =================================
+     NAVIGATION
+================================== -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            VSB
+            <small>BAKERY</small>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#cakes">Our Cakes</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#cakes" class="nav-order">Order Now</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<!-- =================================
+     HERO
+================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                ✨ Welcome to VSB Bakery
+            </div>
+
+            <h1>
+                Freshly Baked
+                <span>Happiness.</span>
+            </h1>
+
+            <p>
+                Delicious homemade cakes crafted with love,
+                care, and the finest ingredients.
+                Making your special moments sweeter, one cake at a time.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#cakes" class="btn">
+                    Order Your Cake →
+                </a>
+
+                <a href="#about" class="btn btn-outline">
+                    Discover Our Story
+                </a>
+
+            </div>
+
+            <div class="hero-quote">
+                "Every Cake Tells a Sweet Story."
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     FEATURES
+================================== -->
+
+<section class="features">
+
+    <div class="container features-grid">
+
+        <div class="feature-item">
+            <div class="icon">❤️</div>
+            <h3>Made With Love</h3>
+            <p>Every cake crafted with care.</p>
+        </div>
+
+        <div class="feature-item">
+            <div class="icon">🍰</div>
+            <h3>Freshly Baked</h3>
+            <p>Freshness in every bite.</p>
+        </div>
+
+        <div class="feature-item">
+            <div class="icon">🌸</div>
+            <h3>Beautiful Designs</h3>
+            <p>Made for your celebrations.</p>
+        </div>
+
+        <div class="feature-item">
+            <div class="icon">🎂</div>
+            <h3>Custom Orders</h3>
+            <p>Your dream cake, our creation.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     ABOUT
+================================== -->
+
+<section class="section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image reveal">
+
+            <img
+            src="https://images.unsplash.com/photo-1559622214-f8a9850965bb?w=900"
+            alt="Beautiful homemade cake">
+
+            <div class="about-badge">
+                Baked<br>With Love ❤️
+            </div>
+
+        </div>
+
+        <div class="about-content reveal">
+
+            <div class="hero-tag">Our Sweet Story</div>
+
+            <h2>A Little About VSB Bakery</h2>
+
+            <p>
+                Welcome to VSB Bakery, where every cake is made
+                with passion, creativity, and love.
+            </p>
+
+            <p>
+                We are a home-based cake bakery dedicated to creating
+                delicious, fresh, and beautiful cakes for your special
+                moments.
+            </p>
+
+            <p>
+                From birthdays and anniversaries to celebrations
+                and everyday happiness, we believe every occasion
+                deserves something sweet.
+            </p>
+
+            <div class="about-points">
+
+                <div><span>✓</span> Homemade Freshness</div>
+                <div><span>✓</span> Quality Ingredients</div>
+                <div><span>✓</span> Custom Cake Designs</div>
+                <div><span>✓</span> Made-to-Order Cakes</div>
+                <div><span>✓</span> Love in Every Bite</div>
+                <div><span>✓</span> Beautiful Creations</div>
+
+            </div>
+
+            <a href="#cakes" class="btn">
+                Explore Our Cakes →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     CAKE COLLECTION
+================================== -->
+
+<section class="section cakes-section" id="cakes">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>Our Delicious Collection</span>
+
+            <h2>Elegance in Every Slice</h2>
+
+            <p>
+                Discover our delicious homemade cake collection,
+                freshly prepared to make every celebration special.
+            </p>
+
+        </div>
+
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All Cakes
+            </button>
+
+            <button class="filter-btn" data-filter="classic">
+                Classic
+            </button>
+
+            <button class="filter-btn" data-filter="premium">
+                Premium
+            </button>
+
+            <button class="filter-btn" data-filter="special">
+                Special
+            </button>
+
+            <button class="filter-btn" data-filter="custom">
+                Customized
+            </button>
+
+        </div>
+
+        <div class="cake-grid" id="cakeGrid">
+
+            <!-- CLASSIC CAKES -->
+
+            <article class="cake-card reveal" data-category="classic">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                    alt="Chocolate Truffle Cake" loading="lazy">
+                    <span class="cake-category">Classic</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Chocolate Truffle Cake</h3>
+                    <p>Rich chocolate layers with smooth truffle cream.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹550</strong></div>
+                        <div>1kg<strong>₹1,000</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Chocolate Truffle Cake',550,1000)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="classic">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=700"
+                    alt="Black Forest Cake" loading="lazy">
+                    <span class="cake-category">Classic</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Black Forest Cake</h3>
+                    <p>Chocolate sponge, whipped cream and cherry goodness.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹450</strong></div>
+                        <div>1kg<strong>₹850</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Black Forest Cake',450,850)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="classic">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700"
+                    alt="White Forest Cake" loading="lazy">
+                    <span class="cake-category">Classic</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>White Forest Cake</h3>
+                    <p>Soft vanilla sponge with white chocolate cream.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹500</strong></div>
+                        <div>1kg<strong>₹950</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('White Forest Cake',500,950)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="classic">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=700"
+                    alt="Vanilla Cream Cake" loading="lazy">
+                    <span class="cake-category">Classic</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Vanilla Cream Cake</h3>
+                    <p>Classic vanilla sponge with delicious cream frosting.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹400</strong></div>
+                        <div>1kg<strong>₹750</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Vanilla Cream Cake',400,750)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="classic">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?w=700"
+                    alt="Butterscotch Cake" loading="lazy">
+                    <span class="cake-category">Classic</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Butterscotch Cake</h3>
+                    <p>Crunchy caramel pieces with creamy frosting.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹450</strong></div>
+                        <div>1kg<strong>₹850</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Butterscotch Cake',450,850)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- PREMIUM CAKES -->
+
+            <article class="cake-card reveal" data-category="premium">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?w=700"
+                    alt="Red Velvet Cake" loading="lazy">
+                    <span class="cake-category">Premium</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Red Velvet Cake</h3>
+                    <p>Velvety red sponge with rich cream cheese-style frosting.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹650</strong></div>
+                        <div>1kg<strong>₹1,200</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Red Velvet Cake',650,1200)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="premium">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700"
+                    alt="Chocolate Fudge Cake" loading="lazy">
+                    <span class="cake-category">Premium</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Chocolate Fudge Cake</h3>
+                    <p>Extra rich chocolate cake with delicious fudge topping.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹600</strong></div>
+                        <div>1kg<strong>₹1,100</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Chocolate Fudge Cake',600,1100)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="premium">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                    alt="Ferrero Rocher Cake" loading="lazy">
+                    <span class="cake-category">Premium</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Ferrero Rocher Cake</h3>
+                    <p>Premium chocolate and hazelnut inspired cake.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹750</strong></div>
+                        <div>1kg<strong>₹1,400</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Ferrero Rocher Cake',750,1400)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="premium">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=700"
+                    alt="KitKat Chocolate Cake" loading="lazy">
+                    <span class="cake-category">Premium</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>KitKat Chocolate Cake</h3>
+                    <p>Chocolate cake decorated with crunchy chocolate pieces.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹650</strong></div>
+                        <div>1kg<strong>₹1,200</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('KitKat Chocolate Cake',650,1200)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="premium">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1602351447937-745cb720612f?w=700"
+                    alt="Oreo Chocolate Cake" loading="lazy">
+                    <span class="cake-category">Premium</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Oreo Chocolate Cake</h3>
+                    <p>Chocolate sponge with Oreo-inspired cream and crunch.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹550</strong></div>
+                        <div>1kg<strong>₹1,050</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Oreo Chocolate Cake',550,1050)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- SPECIAL CAKES -->
+
+            <article class="cake-card reveal" data-category="special">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700"
+                    alt="Fresh Fruit Cake" loading="lazy">
+                    <span class="cake-category">Special</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Fresh Fruit Cake</h3>
+                    <p>Fresh seasonal fruit with soft cream and sponge.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹600</strong></div>
+                        <div>1kg<strong>₹1,100</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Fresh Fruit Cake',600,1100)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="special">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=700"
+                    alt="Pineapple Cake" loading="lazy">
+                    <span class="cake-category">Special</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Pineapple Cake</h3>
+                    <p>Light sponge with pineapple flavour and cream.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹450</strong></div>
+                        <div>1kg<strong>₹850</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Pineapple Cake',450,850)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="special">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700"
+                    alt="Mango Cake" loading="lazy">
+                    <span class="cake-category">Special</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Mango Cake</h3>
+                    <p>Delicious mango-inspired cream cake for fruit lovers.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹450</strong></div>
+                        <div>1kg<strong>₹1,000</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Mango Cake',550,1000)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <article class="cake-card reveal" data-category="special">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1562440499-64c9a111f713?w=700"
+                    alt="Strawberry Cake" loading="lazy">
+                    <span class="cake-category">Special</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Strawberry Cake</h3>
+                    <p>Sweet strawberry cream with soft vanilla sponge.</p>
+
+                    <div class="price-list">
+                        <div>500g<strong>₹550</strong></div>
+                        <div>1kg<strong>₹1,000</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="orderCake('Strawberry Cake',550,1000)">
+                        Order Now →
+                    </button>
+                </div>
+
+            </article>
+
+
+            <!-- CUSTOMIZED CAKE -->
+
+            <article class="cake-card reveal" data-category="custom">
+
+                <div class="cake-image">
+                    <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=700"
+                    alt="Customized Birthday Cake" loading="lazy">
+                    <span class="cake-category">Customized</span>
+                </div>
+
+                <div class="cake-info">
+                    <h3>Customized Birthday Cake</h3>
+                    <p>Beautiful personalized cakes designed for your occasion.</p>
+
+                    <div class="price-list">
+                        <div>Starting Price<strong>₹800/kg</strong></div>
+                    </div>
+
+                    <button class="btn cake-order"
+                    onclick="openCustomForm()">
+                        Customize Now →
+                    </button>
+                </div>
+
+            </article>
+
+        </div>
+
+        <p style="text-align:center;margin-top:30px;color:#705b52;font-size:13px;">
+            * Prices are indicative. Customized cake prices may vary
+            depending on design, ingredients and weight.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     CUSTOM CAKE SECTION
+================================== -->
+
+<section class="section custom-section" id="custom">
+
+    <div class="container">
+
+        <span style="color:#f3c2c2;letter-spacing:3px;font-size:12px;">
+            MADE JUST FOR YOU
+        </span>
+
+        <h2>Your Dream Cake,<br>Our Creation!</h2>
+
+        <p>
+            Have a special design in mind? Let us turn your imagination
+            into a beautiful and delicious cake.
+            Celebrate your moments with something truly special.
+        </p>
+
+        <div class="custom-types">
+
+            <span>🎂 Birthday Cakes</span>
+            <span>💍 Anniversary Cakes</span>
+            <span>🌸 Designer Cakes</span>
+            <span>📸 Photo Cakes</span>
+            <span>🎈 Kids' Theme Cakes</span>
+
+        </div>
+
+        <button class="btn" onclick="openCustomForm()">
+            Customize Your Cake →
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     WHY CHOOSE US
+================================== -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Why We Are Special</span>
+            <h2>Why Choose VSB Bakery?</h2>
+            <p>Because every special moment deserves a cake made with love.</p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card reveal">
+                <div class="icon">❤️</div>
+                <h3>Made With Love</h3>
+                <p>Every cake is prepared with care, passion and attention to detail.</p>
+            </div>
+
+            <div class="why-card reveal">
+                <div class="icon">🍰</div>
+                <h3>Fresh Ingredients</h3>
+                <p>We focus on quality ingredients and delicious homemade goodness.</p>
+            </div>
+
+            <div class="why-card reveal">
+                <div class="icon">🎨</div>
+                <h3>Beautiful Designs</h3>
+                <p>Creative and attractive cakes for your memorable celebrations.</p>
+            </div>
+
+            <div class="why-card reveal">
+                <div class="icon">🎉</div>
+                <h3>Every Occasion</h3>
+                <p>Perfect cakes for birthdays, anniversaries and special moments.</p>
+            </div>
+
+            <div class="why-card reveal">
+                <div class="icon">🏡</div>
+                <h3>Homemade Goodness</h3>
+                <p>Enjoy the warmth and happiness of freshly homemade cakes.</p>
+            </div>
+
+            <div class="why-card reveal">
+                <div class="icon">✨</div>
+                <h3>Customized Orders</h3>
+                <p>Personalized cake designs created according to your wishes.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     QUOTES
+================================== -->
+
+<section class="quote-section">
+
+    <div class="quote-icon">❝</div>
+
+    <h2 id="quoteText">
+        Life is short. Eat the cake first!
+    </h2>
+
+    <div class="quote-author">
+        SWEET THOUGHTS FROM VSB BAKERY
+    </div>
+
+    <div class="quote-dots" id="quoteDots"></div>
+
+</section>
+
+<!-- =================================
+     GALLERY
+================================== -->
+
+<section class="section" id="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Our Sweet Creations</span>
+            <h2>Sweet Moments Gallery</h2>
+            <p>A little collection of beautiful cakes and delicious memories.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                alt="Chocolate cake" loading="lazy" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=700"
+                alt="Birthday cake" loading="lazy" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=700"
+                alt="Cream cake" loading="lazy" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=700"
+                alt="Designer cake" loading="lazy" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1559622214-f8a9850965bb?w=700"
+                alt="Homemade cake" loading="lazy" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700"
+                alt="Fruit cake" loading="lazy" onclick="openLightbox(this)">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     TESTIMONIALS
+================================== -->
+
+<section class="section testimonial-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Sweet Words</span>
+            <h2>Customer Love</h2>
+            <p>Every smile makes our baking journey sweeter.</p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"The cake was absolutely delicious! Everyone loved it."</p>
+                <small>Sample testimonial — replace with a genuine review.</small>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Beautiful design and amazing taste. Highly recommended!"</p>
+                <small>Sample testimonial — replace with a genuine review.</small>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Fresh, soft, and perfectly sweet. Will definitely order again!"</p>
+                <small>Sample testimonial — replace with a genuine review.</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     HOW TO ORDER
+================================== -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Simple & Easy</span>
+            <h2>How To Order</h2>
+        </div>
+
+        <div class="steps-grid">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Choose Your Cake</h3>
+                <p>Explore our delicious cake collection and select your favourite flavour.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Customize Your Order</h3>
+                <p>Select the weight, flavour, design and other preferences.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Confirm Your Order</h3>
+                <p>Send your request through WhatsApp and confirm availability with us.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     CONTACT
+================================== -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="contact-info">
+
+            <span class="hero-tag">GET IN TOUCH</span>
+
+            <h2>Let's Make Your Day Sweeter!</h2>
+
+            <p>
+                Have a question or want to order a beautiful cake?
+                We would love to hear from you.
+                Contact VSB Bakery today!
+            </p>
+
+            <div class="contact-detail">
+                <div class="icon">💬</div>
+                <div>
+                    <strong>WhatsApp</strong>
+                    <small>Contact us for cake orders</small>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="icon">📍</div>
+                <div>
+                    <strong>Our Location</strong>
+                    <small>Home Bakery – Location to be updated</small>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="icon">📸</div>
+                <div>
+                    <strong>Instagram</strong>
+                    <small>Instagram profile to be updated</small>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="icon">🕒</div>
+                <div>
+                    <strong>Working Hours</strong>
+                    <small>Contact us for order availability</small>
+                </div>
+            </div>
+
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <h3 style="font-size:26px;margin-bottom:25px;">
+                Send Your Enquiry
+            </h3>
+
+            <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" required
+                placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="contactPhone">Phone Number</label>
+                <input type="tel" id="contactPhone" required
+                pattern="[0-9+\s()-]{7,20}"
+                placeholder="Enter your phone number">
+            </div>
+
+            <div class="form-group">
+                <label for="contactMessage">Your Message</label>
+                <textarea id="contactMessage" required
+                placeholder="Tell us what you need..."></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width:100%;">
+                Send Enquiry on WhatsApp →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     FOOTER
+================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <div class="footer-logo">VSB BAKERY</div>
+
+                <p>
+                    Homemade With Love, Baked With Passion.
+                    Every cake tells a sweet story.
+                    Making your celebrations beautiful and delicious.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#cakes">Our Cakes</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Our Promise</h3>
+
+                <p>❤️ Made with Love</p>
+                <p>🎂 Freshly Baked</p>
+                <p>🌸 Beautiful Creations</p>
+                <p>✨ Sweet Memories</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                © 2026 VSB Bakery. All Rights Reserved.
+                <br>
+                Made with ❤️ for cake lovers.
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =================================
+     FLOATING WHATSAPP
+================================== -->
+
+<a href="#" class="whatsapp-float"
+id="whatsappFloat" target="_blank"
+rel="noopener noreferrer"
+aria-label="Chat with VSB Bakery on WhatsApp">
+    ☎
+</a>
+
+<!-- =================================
+     CUSTOM ORDER MODAL
+================================== -->
+
+<div class="modal" id="customModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close"
+        onclick="closeCustomForm()"
+        aria-label="Close">&times;</button>
+
+        <h2>Customize Your Cake 🎂</h2>
+
+        <form id="customForm">
+
+            <div class="form-group">
+                <label for="customerName">Your Name</label>
+                <input type="text" id="customerName" required
+                placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone" required
+                pattern="[0-9+\s()-]{7,20}"
+                placeholder="Enter phone number">
+            </div>
+
+            <div class="form-group">
+                <label for="cakeType">Cake Type</label>
+
+                <select id="cakeType" required>
+                    <option value="">Select Cake Type</option>
+                    <option>Birthday Cake</option>
+                    <option>Anniversary Cake</option>
+                    <option>Photo Cake</option>
+                    <option>Designer Cake</option>
+                    <option>Kids Theme Cake</option>
+                    <option>Chocolate Cake</option>
+                    <option>Custom Design</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cakeWeight">Cake Weight</label>
+
+                <select id="cakeWeight" required>
+                    <option value="">Select Weight</option>
+                    <option>500g</option>
+                    <option>1kg</option>
+                    <option>1.5kg</option>
+                    <option>2kg</option>
+                    <option>Above 2kg</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cakeFlavor">Preferred Flavour</label>
+
+                <select id="cakeFlavor" required>
+                    <option value="">Choose Flavour</option>
+                    <option>Chocolate</option>
+                    <option>Vanilla</option>
+                    <option>Butterscotch</option>
+                    <option>Black Forest</option>
+                    <option>Red Velvet</option>
+                    <option>Strawberry</option>
+                    <option>Fruit</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cakeDesign">Design Details</label>
+
+                <textarea id="cakeDesign"
+                placeholder="Describe your dream cake..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="deliveryDate">Required Date</label>
+
+                <input type="date" id="deliveryDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="extraMessage">Additional Message</label>
+
+                <textarea id="extraMessage"
+                placeholder="Any other requirements?"></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width:100%;">
+                Send Custom Order on WhatsApp →
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- =================================
+     IMAGE LIGHTBOX
+================================== -->
+
+<div class="modal lightbox" id="lightbox"
+onclick="closeLightbox()">
+
+    <button class="modal-close"
+    aria-label="Close image">&times;</button>
+
+    <img id="lightboxImage" alt="Enlarged cake photograph">
+
+</div>
+
+<!-- =================================
+     JAVASCRIPT
+================================== -->
+
+<script>
+
+/* =================================
+   WHATSAPP CONFIGURATION
+================================= */
+
+// IMPORTANT:
+// Replace this with the bakery owner's WhatsApp number.
+// Use country code + number without + or spaces.
+// Example format for India: 919876543210
+
+const WHATSAPP_NUMBER = "91YOURNUMBER";
+
+function openWhatsApp(message) {
+
+    if (!/^91\d{10}$/.test(WHATSAPP_NUMBER)) {
+        alert(
+            "Please configure the VSB Bakery WhatsApp number in the HTML code first."
+        );
+        return;
+    }
+
+    const url =
+        "https://wa.me/" +
+        WHATSAPP_NUMBER +
+        "?text=" +
+        encodeURIComponent(message);
+
+    window.open(url, "_blank", "noopener,noreferrer");
+}
+
+
+/* =================================
+   MOBILE MENU
+================================= */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+
+    });
+
+});
+
+
+/* =================================
+   CAKE CATEGORY FILTER
+================================= */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const cakeCards = document.querySelectorAll(".cake-card");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        filterButtons.forEach(btn =>
+            btn.classList.remove("active")
+        );
+
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        cakeCards.forEach(card => {
+
+            if (
+                filter === "all" ||
+                card.dataset.category === filter
+            ) {
+                card.classList.remove("hidden");
+            } else {
+                card.classList.add("hidden");
+            }
+
+        });
+
+    });
+
+});
+
+
+/* =================================
+   CAKE ORDERING
+================================= */
+
+function orderCake(name, price500, price1000) {
+
+    const size = prompt(
+        "Choose your cake size:\n\n" +
+        "1. 500g - ₹" + price500 + "\n" +
+        "2. 1kg - ₹" + price1000 + "\n\n" +
+        "Enter 1 or 2:"
+    );
+
+    if (size === null) return;
+
+    let weight;
+    let price;
+
+    if (size.trim() === "1") {
+        weight = "500g";
+        price = price500;
+    } else if (size.trim() === "2") {
+        weight = "1kg";
+        price = price1000;
+    } else {
+        alert("Please enter 1 or 2 to select a valid cake size.");
+        return;
+    }
+
+    const message =
+        "Hello VSB Bakery! ❤️\n\n" +
+        "I would like to order a cake.\n\n" +
+        "Cake: " + name + "\n" +
+        "Weight: " + weight + "\n" +
+        "Listed Price: ₹" + price + "\n\n" +
+        "Please confirm availability and order details.\n\n" +
+        "Thank you!";
+
+    openWhatsApp(message);
+
+}
+
+
+/* =================================
+   CUSTOM CAKE MODAL
+================================= */
+
+const customModal = document.getElementById("customModal");
+
+function openCustomForm() {
+
+    customModal.classList.add("show");
+    document.body.style.overflow = "hidden";
+
+}
+
+function closeCustomForm() {
+
+    customModal.classList.remove("show");
+    document.body.style.overflow = "";
+
+}
+
+customModal.addEventListener("click", event => {
+
+    if (event.target === customModal) {
+        closeCustomForm();
+    }
+
+});
+
+
+/* =================================
+   CUSTOM CAKE FORM
+================================= */
+
+document.getElementById("customForm")
+.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("customerName").value.trim();
+
+    const phone =
+        document.getElementById("customerPhone").value.trim();
+
+    const type =
+        document.getElementById("cakeType").value;
+
+    const weight =
+        document.getElementById("cakeWeight").value;
+
+    const flavor =
+        document.getElementById("cakeFlavor").value;
+
+    const design =
+        document.getElementById("cakeDesign").value.trim();
+
+    const date =
+        document.getElementById("deliveryDate").value;
+
+    const extra =
+        document.getElementById("extraMessage").value.trim();
+
+    const message =
+        "Hello VSB Bakery! ❤️\n\n" +
+        "I want to place a customized cake order.\n\n" +
+        "Customer Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Cake Type: " + type + "\n" +
+        "Weight: " + weight + "\n" +
+        "Flavour: " + flavor + "\n" +
+        "Design Details: " + (design || "Not specified") + "\n" +
+        "Required Date: " + date + "\n" +
+        "Additional Message: " + (extra || "None") + "\n\n" +
+        "Please share the final price and availability.\n\n" +
+        "Thank you!";
+
+    openWhatsApp(message);
+
+});
+
+
+/* =================================
+   CONTACT FORM
+================================= */
+
+document.getElementById("contactForm")
+.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("contactName").value.trim();
+
+    const phone =
+        document.getElementById("contactPhone").value.trim();
+
+    const message =
+        document.getElementById("contactMessage").value.trim();
+
+    const whatsappMessage =
+        "Hello VSB Bakery! ❤️\n\n" +
+        "I have an enquiry.\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Message: " + message;
+
+    openWhatsApp(whatsappMessage);
+
+});
+
+
+/* =================================
+   GALLERY LIGHTBOX
+================================= */
+
+const lightbox = document.getElementById("lightbox");
+
+function openLightbox(image) {
+
+    document.getElementById("lightboxImage").src = image.src;
+
+    lightbox.classList.add("show");
+    document.body.style.overflow = "hidden";
+
+}
+
+function closeLightbox() {
+
+    lightbox.classList.remove("show");
+    document.body.style.overflow = "";
+
+}
+
+
+/* =================================
+   BAKERY QUOTES SLIDER
+================================= */
+
+const quotes = [
+
+    "Life is short. Eat the cake first!",
+
+    "Good things come to those who bake.",
+
+    "A party without cake is just a meeting.",
+
+    "Every celebration becomes sweeter with cake.",
+
+    "Baked with love, served with happiness.",
+
+    "Behind every beautiful cake is a little love and a lot of creativity.",
+
+    "Sweet moments deserve sweeter memories.",
+
+    "Freshly baked, lovingly created, happily shared."
+
+];
+
+let currentQuote = 0;
+
+const quoteText = document.getElementById("quoteText");
+const quoteDots = document.getElementById("quoteDots");
+
+quotes.forEach((quote, index) => {
+
+    const dot = document.createElement("button");
+
+    dot.className = "quote-dot" +
+        (index === 0 ? " active" : "");
+
+    dot.setAttribute("aria-label", "Show quote " + (index + 1));
+
+    dot.addEventListener("click", () => {
+        showQuote(index);
+    });
+
+    quoteDots.appendChild(dot);
+
+});
+
+function showQuote(index) {
+
+    currentQuote = index;
+
+    quoteText.style.opacity = "0";
+
+    setTimeout(() => {
+
+        quoteText.textContent = quotes[index];
+
+        quoteText.style.transition = ".4s";
+        quoteText.style.opacity = "1";
+
+    }, 200);
+
+    document.querySelectorAll(".quote-dot")
+    .forEach((dot, i) => {
+
+        dot.classList.toggle("active", i === index);
+
+    });
+
+}
+
+setInterval(() => {
+
+    showQuote((currentQuote + 1) % quotes.length);
+
+}, 4000);
+
+
+/* =================================
+   SCROLL REVEAL
+================================= */
+
+const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+    {
+        threshold: 0.12
+    }
+);
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+    revealObserver.observe(element);
+
+});
+
+
+/* =================================
+   WHATSAPP FLOATING BUTTON
+================================= */
+
+document.getElementById("whatsappFloat")
+.addEventListener("click", event => {
+
+    event.preventDefault();
+
+    openWhatsApp(
+        "Hello VSB Bakery! ❤️\n\n" +
+        "I would like to know more about your delicious cakes."
+    );
+
+});
+
+
+/* =================================
+   DATE VALIDATION
+================================= */
+
+const dateInput = document.getElementById("deliveryDate");
+
+const today = new Date();
+
+const localDate =
+    new Date(
+        today.getTime() - today.getTimezoneOffset() * 60000
+    ).toISOString().split("T")[0];
+
+dateInput.min = localDate;
+
+
+/* =================================
+   KEYBOARD ACCESSIBILITY
+================================= */
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+
+        closeCustomForm();
+        closeLightbox();
+
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
